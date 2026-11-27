@@ -1,0 +1,11 @@
+https://example.com|Example Domain|pages/page1.txt
+https://www.iana.org/domains/example|Example Domains|pages/page2.txt
+https://example.com|Example Domain|pages/crawl1.txt
+https://example.com|Example Domain|pages/crawl1.txt
+https://example.com|Example Domain|pages/crawl1.txt
+https://example.com|Example Domain|pages/crawl1.txt
+https://example.com|Example Domain|pages/crawl1.txt
+https://iana.org/help/example-domains|Example Domains|pages/crawl2.txt
+https://pti.icann.org|Public Technical Identifiers (PTI)|pages/crawl3.txt
+https://www.icann.org/privacy/policy|Privacy Policy|pages/crawl5.txt
+https://example.com|Example Domain|pages/crawl1.txt

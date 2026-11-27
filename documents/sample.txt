@@ -1,0 +1,4 @@
+C is a powerful programming language.
+C is used for system programming.
+Programming in C is interesting.
+A search engine can find words inside documents.
