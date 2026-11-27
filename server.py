@@ -74,8 +74,8 @@ SEARCH_CATEGORY_TERMS = {
     "videos": "video",
 }
 
-HOST = "127.0.0.1"
-PORT = 8000
+HOST = os.environ.get("HOST", "127.0.0.1")
+PORT = int(os.environ.get("PORT", "8000"))
 
 
 def safe_http_url(value):

@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: mini-search-engine
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: SEARXNG_SECRET
+        generateValue: true
